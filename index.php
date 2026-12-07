@@ -25,7 +25,7 @@ include('valida_sessao.php');
 
     <!-- Botão de sair alinhado à direita -->
     <div class="topbar">
-        <a href="logout.php" class="btn-back">🚪 Game Over</a>
+        <a href="logout.php" class="btn-back">🚪 Sair</a>
     </div>
 
     <!-- Cabeçalho de boas-vindas -->
